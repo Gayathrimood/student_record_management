@@ -1,0 +1,99 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #eaf4ff, #f5edff);
+    margin: 0;
+    padding: 40px;
+    color: #26374a;
+}
+
+h1 {
+    text-align: center;
+    color: #345b82;
+    margin-bottom: 30px;
+}
+
+/* Common button design */
+button, .btn {
+    display: inline-block;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 20px;
+    margin: 5px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Add button */
+.btn-add {
+    background: #4caf91;
+}
+
+/* View button */
+.btn-view {
+    background: #548bd4;
+}
+
+/* Dashboard button */
+.btn-dashboard {
+    background: #9875c7;
+}
+
+/* Edit button */
+.btn-edit {
+    background: #e6a23c;
+}
+
+/* Delete button */
+.btn-delete {
+    background: #e66b78;
+}
+
+button:hover, .btn:hover {
+    transform: translateY(-3px);
+    filter: brightness(0.92);
+    box-shadow: 0 5px 12px #00000020;
+}
+
+/* Table design */
+table {
+    width: 90%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+th {
+    background: #548bd4;
+    color: white;
+    padding: 16px;
+}
+
+td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #edf0f5;
+}
+
+/* Search box */
+input {
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #548bd4;
+}

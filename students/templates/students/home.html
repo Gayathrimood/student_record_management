@@ -1,0 +1,53 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="{% static 'students/style.css' %}">
+
+    <style>
+        body {
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        h3 {
+            color: #555;
+            margin-bottom: 35px;
+        }
+
+        a {
+            display: inline-block;
+            background-color: #2879a5;
+            color: white;
+            padding: 15px 30px;
+            margin: 15px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        a:hover {
+            background-color: #154360;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Record Management System</h1>
+
+    <h3>Welcome to Student Management Portal</h3>
+
+    <a href="/students/add/">Add Student</a>
+
+    <a href="/students/list/">View Students</a>
+    <a href="/dashboard/">Dashboard</a>
+
+</body>
+</html>

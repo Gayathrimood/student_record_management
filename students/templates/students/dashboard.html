@@ -1,0 +1,77 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="{% static 'students/style.css' %}">
+
+    <style>
+        .dashboard {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: white;
+            width: 210px;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            color: #2879a5;
+            font-size: 32px;
+        }
+
+        .card p {
+            color: #555;
+            font-weight: bold;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Dashboard</h1>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h2>{{ total_students }}</h2>
+            <p>Total Students</p>
+        </div>
+
+        <div class="card">
+            <h2>{{ male_students }}</h2>
+            <p>Male Students</p>
+        </div>
+
+        <div class="card">
+            <h2>{{ female_students }}</h2>
+            <p>Female Students</p>
+        </div>
+
+        <div class="card">
+            <h2>{{ other_students }}</h2>
+            <p>Other Students</p>
+        </div>
+
+    </div>
+
+    <center>
+        <a class="back" href="/">Back to Home</a>
+    </center>
+
+</body>
+</html>
